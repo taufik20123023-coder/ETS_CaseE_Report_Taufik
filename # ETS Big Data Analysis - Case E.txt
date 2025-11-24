@@ -1,0 +1,20 @@
+# ETS Big Data Analysis - Case E
+
+Nama: Taufik Firdaus
+Kelas: A.23
+Dataset: daily-minimum-temperatures.csv
+
+Project ini berisi model forecasting suhu harian 1 hari ke depan menggunakan KNIME Analytics Platform.
+
+Model yang digunakan:
+- Linear Regression
+- Random Forest Regression
+
+Dataset dilakukan preprocessing (convert date, feature extraction, lag feature & splitting)
+Evaluasi menggunakan RMSE.
+
+Hasil Sementara:
+Linear Regression RMSE: ...
+Random Forest RMSE: ...
+
+Model terbaik berdasarkan nilai RMSE adalah: ...
